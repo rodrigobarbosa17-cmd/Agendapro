@@ -1,5 +1,7 @@
 # 📅 AgendaPro
 
+**Aluno:** Rodrigo Barbosa da Silveira **Nº:** 40
+
 Sistema de agendamento e gestão desenvolvido em PHP/Laravel.
 
 ## 📋 Pré-requisitos
